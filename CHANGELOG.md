@@ -1,3 +1,7 @@
+# Unreleased
+
+- Raise the `engines.node` floor from `>=20` to `>=22.20`. Node 20 is end of life and cannot negotiate hybrid ML-KEM TLS. This is a packaging constraint only; no runtime behavior changes. Not published yet.
+
 # 0.1.5 — Inquiry annotation accuracy
 
 `submit_inquiry` previously advertised `openWorldHint: false` for every sink, even

@@ -15,7 +15,7 @@ those requirements.
 
 ## Quickstart (business owner)
 
-1. Install Node.js 20+ (or use the version already on your machine — check with `node -v`).
+1. Install Node.js 22.20+ (or use the version already on your machine — check with `node -v`).
 2. Generate a starter config for your industry:
 
    ```
