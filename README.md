@@ -172,6 +172,12 @@ other MCP clients):
 }
 ```
 
+## Try it on Glama
+
+[![gbrussich52/mainstreet-mcp MCP server](https://glama.ai/mcp/servers/gbrussich52/mainstreet-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gbrussich52/mainstreet-mcp)
+
+Main Street MCP is listed on [Glama](https://glama.ai/mcp/servers/gbrussich52/mainstreet-mcp). There you can browse the server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install anything.
+
 ## Example configs
 
 `examples/` has one working `<industry>.business.yaml` per supported industry — the same
