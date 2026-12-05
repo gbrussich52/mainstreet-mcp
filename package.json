@@ -23,7 +23,7 @@
     "prepare": "tsc -p tsconfig.json"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.20"
   },
   "dependencies": {
     "@modelcontextprotocol/node": "2.1.2",
